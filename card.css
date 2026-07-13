@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+     background-color: rgb(224, 219, 219);
+     width: 50%;
+     height: 67%;
+     align-items: center;
+     margin-left: 250px;
+     display: grid;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr ;
+    grid-template-areas: 
+    "card1 card2 card2"
+    "card1 card3 card4"
+    "card5 card5 card6";
+    gap: 10px; 
+    margin: 50px 50px 50px 50px;
+    border: 20px solid white;
+    border-radius: 40px;
+    background-color: white;
+}
+.container div{
+    padding: 20px;
+}
+.card1{
+    display: grid;
+    grid-area: card1;
+    background-color: rgba(193, 175, 210, 0.531);
+    border-radius: 20px;
+    width: 300px;
+}
+.card1 img{
+    width: 260px;
+    height: 200px;
+}
+.card2{
+    grid-area: card2;
+    display: flex;
+    background-color: rgba(255, 182, 193, 0.825);
+    width: 573px;
+    height: 200px;
+    border-radius: 20px;
+}
+.card2 img{    
+    grid-area: card3;
+    height: 200px;
+    width: 300px;
+    padding: 10px;
+}
+.card3{
+    display: grid;
+    background-color: rgba(255, 255, 0, 0.113);
+    height: 200px;
+    width: 280px;
+    border-radius: 20px;
+}
+.card3 img{
+    height: 150px;
+    width: 250px;
+    padding: 0px 40px 10px 10px;
+    margin: 0px 10px 0px 70px;
+}
+.card4{      
+    display: grid;
+    grid-area: card4; 
+    background-color: rgba(160, 214, 160, 0.322); 
+    height: 200px;
+    width: 280px;
+    border-radius: 20px;
+    margin-right: auto;
+}
+.card4 img{
+    height: 100px;
+    width: 250px;
+    padding-left: 100px;
+    margin-top: 0px;
+    padding-bottom: 15px;
+}
+.card5{
+    grid-area: card5;
+    background-color: rgba(255, 160, 122, 0.37);
+    height: 200px;
+    display: flex;
+    border-radius: 20px;
+}
+.card5 img{
+    height: 360px;
+    width: 360px;
+    margin-top: auto;
+    padding-bottom: 180px;
+}
+.card6{
+    display: grid;
+    grid-area: card6;
+    background-color: rgba(173, 216, 230, 0.342);
+    width: 280px;
+    height:200px ;
+    border-radius: 20px;
+    margin-right: auto; 
+}
+.card6 img{
+    height: 90px;
+    width: 200px;
+    margin-left: 60px;
+}
+h1{
+    margin-top: 10px;
+}
+p{
+    gap: 40px;
+    font-size: 20px;
+}
+p{
+    font-size: 15px;
+}
